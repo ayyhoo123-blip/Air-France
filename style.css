@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #17243b;
+    background: white;
+}
+
+header {
+    background: #071b36;
+    color: white;
+    padding: 23px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e44a62;
+}
+
+.header-button {
+    color: white;
+    background: #c52540;
+    padding: 13px 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg, #071b36ed, #071b3655),
+        url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1800")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #c52540;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 88px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #c52540;
+    color: white;
+    text-decoration: none;
+    padding: 16px 27px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover,
+.header-button:hover {
+    background: #941b30;
+}
+
+section {
+    padding: 85px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.about {
+    max-width: 1100px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+.fleet {
+    background: #f2f5f9;
+}
+
+.section-description {
+    color: #68758a;
+    margin-bottom: 35px;
+}
+
+.fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.fleet-card {
+    background: white;
+    padding: 35px 20px;
+    border-bottom: 4px solid #c52540;
+    box-shadow: 0 5px 25px #071b3610;
+    transition: 0.3s;
+}
+
+.fleet-card:hover {
+    transform: translateY(-5px);
+}
+
+.fleet-card h3 {
+    color: #071b36;
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.fleet-card p {
+    padding: 9px;
+    border-bottom: 1px solid #eeeeee;
+    color: #566176;
+}
+
+.fleet-card .retro {
+    color: #c52540;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.destination-banner {
+    margin-top: 40px;
+    padding: 65px 20px;
+    color: white;
+    background: linear-gradient(120deg, #071b36, #174d80);
+}
+
+.destination-banner h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.destination-banner p {
+    line-height: 1.7;
+}
+
+.careers {
+    background: #f2f5f9;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+    margin: 40px 0;
+}
+
+.career-card {
+    background: white;
+    padding: 30px 15px;
+    font-size: 30px;
+    box-shadow: 0 5px 20px #071b3610;
+}
+
+.career-card h3 {
+    font-size: 16px;
+    margin-top: 15px;
+    color: #071b36;
+}
+
+.contact {
+    background: #071b36;
+    color: white;
+}
+
+.contact .eyebrow {
+    color: #f06b7d;
+}
+
+.contact p {
+    line-height: 1.8;
+}
+
+footer {
+    background: #041326;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 2;
+}
+
+footer h2 {
+    letter-spacing: 4px;
+}
+
+footer small {
+    color: #aab4c2;
+}
+
+@media (max-width: 750px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 55px 7%;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+}
